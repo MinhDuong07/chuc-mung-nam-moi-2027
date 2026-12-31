@@ -133,7 +133,6 @@
 
   <div class="btns">
     <button class="btn-lantern" id="btnLantern" type="button">🏮 Thả đèn điều ước</button>
-    <button class="btn-music" id="btnMusic" type="button">🎵 Bật nhạc Tết</button>
     <button class="btn-ghost" id="btnFire" type="button">🎆 Bắn pháo hoa</button>
   </div>
 
@@ -171,7 +170,7 @@
     </div>
   </section>
 
-  <p class="hint">👆 Chạm vào bầu trời để bắn pháo hoa tại điểm chạm</p>
+  <p class="hint">👆 Chạm vào màn hình là có nhạc Tết và pháo hoa ngay</p>
   <footer>Chúc bạn một năm 2027 rực rỡ như đêm hội này! 🏮🎇</footer>
 </main>
 
@@ -393,21 +392,18 @@
     else if (step % 4 === 2) drum(t, false);
     step++;
   }
-  var btnMusic = document.getElementById("btnMusic");
-  btnMusic.addEventListener("click", function(){
+  /* Chạm vào trang lần đầu là nhạc Tết tự phát (trình duyệt chặn nhạc tự kêu khi chưa chạm) */
+  var musicStarted = false;
+  function startMusic(){
+    if (musicStarted) return;
+    musicStarted = true;
     if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-    if (musicOn) {
-      clearInterval(musicTimer); musicTimer = null; musicOn = false;
-      btnMusic.textContent = "🎵 Bật nhạc Tết";
-    } else {
-      audioCtx.resume();
-      step = 0; playStep();
-      musicTimer = setInterval(playStep, 235);
-      musicOn = true;
-      btnMusic.textContent = "🔇 Tắt nhạc";
-      releaseLantern("Nhạc Tết 🎵");
-    }
-  });
+    audioCtx.resume();
+    step = 0; playStep();
+    musicTimer = setInterval(playStep, 235);
+    musicOn = true;
+  }
+  document.addEventListener("pointerdown", startMusic);
 
   /* ---------- Chia sẻ ---------- */
   document.getElementById("btnShare").addEventListener("click", function(){
