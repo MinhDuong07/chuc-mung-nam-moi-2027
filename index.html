@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Đêm Hội Điều Ước 2027 🏮 Chúc Mừng Năm Mới</title>
+<title>Một Năm Mới Bình An 2027 🏮 Chúc Mừng Năm Mới</title>
 <meta name="description" content="Chúc mừng năm mới 2027! Thả đèn điều ước, mở lì xì may mắn và xem pháo hoa cùng mọi người.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Đêm Hội Điều Ước 2027 🏮">
-<meta property="og:description" content="Thả một chiếc đèn điều ước cho năm mới, mở lì xì may mắn và nhận lời chúc dành cho bạn!">
+<meta property="og:title" content="Một Năm Mới Bình An 2027 🏮">
+<meta property="og:description" content="Chạm vào bao lì xì để mở lời chúc bình an cho năm mới 2027, thả đèn điều ước và xem pháo hoa!">
 <meta property="og:image" content="https://minhduong07.github.io/chuc-mung-nam-moi-2027/og.png">
 <meta property="og:url" content="https://minhduong07.github.io/chuc-mung-nam-moi-2027/">
 <meta name="twitter:card" content="summary_large_image">
@@ -121,31 +121,20 @@
 </svg>
 
 <main>
-  <span class="badge">🏮 Đêm Hội Điều Ước</span>
+  <span class="badge">🏮 Một Năm Mới Bình An</span>
   <h1>Chúc Mừng <span class="gold">Năm Mới</span></h1>
   <div class="year">2027</div>
-  <p class="sub">Một bầu trời mới đang mở ra — <b>hãy thả điều ước của bạn lên đó</b></p>
+  <p class="sub">Chạm vào <b>bao lì xì</b> để mở lời chúc <b>bình an</b> cho năm mới 🧧</p>
 
   <p class="wish-main">
-    Gửi tới tất cả mọi người: chúc một năm <b>mạnh khỏe</b>, <b>bình an</b>, <b>hạnh phúc</b> bên gia đình,
-    công việc hanh thông, tài lộc dồi dào và mọi điều ước đều thành hiện thực! 🎉
+    Gửi tới tất cả mọi người: chúc <b>một năm mới bình an</b> — gia đình sum vầy, ông bà khỏe mạnh,
+    con cháu quây quần, nhà nhà ấm êm và mọi điều ước đều thành hiện thực! 🎉
   </p>
 
   <div class="btns">
     <button class="btn-lantern" id="btnLantern" type="button">🏮 Thả đèn điều ước</button>
     <button class="btn-ghost" id="btnFire" type="button">🎆 Bắn pháo hoa</button>
   </div>
-
-  <section class="panel">
-    <h2>Chọn điều ước của bạn</h2>
-    <p class="desc">Bấm vào một điều ước, chiếc đèn mang theo lời chúc ấy sẽ bay lên bầu trời năm mới.</p>
-    <div class="chips">
-      <button class="chip" type="button" data-wish="Sức Khỏe">💪 Sức Khỏe</button>
-      <button class="chip" type="button" data-wish="Tài Lộc">💰 Tài Lộc</button>
-      <button class="chip" type="button" data-wish="Tình Duyên">💖 Tình Duyên</button>
-      <button class="chip" type="button" data-wish="Sự Nghiệp">🚀 Sự Nghiệp</button>
-    </div>
-  </section>
 
   <section class="panel">
     <h2>Mở lì xì may mắn</h2>
@@ -160,13 +149,24 @@
         <div class="env-face env-back">
           <div class="lucky-label">Số lộc của bạn</div>
           <div class="lucky-num" id="luckyNum">68</div>
-          <p id="luckyWish">Chúc bạn năm mới vạn sự như ý!</p>
+          <p id="luckyWish">Chúc bạn một năm mới bình an, gia đình sum vầy hạnh phúc!</p>
         </div>
       </div>
     </div>
     <div class="btns">
       <button class="btn-gold btn-lantern" id="btnAgain" type="button" style="display:none">🧧 Mở bao khác</button>
       <button class="btn-ghost" id="btnShare" type="button">🔗 Chia sẻ cho bạn bè</button>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Chọn điều ước của bạn</h2>
+    <p class="desc">Bấm vào một điều ước, chiếc đèn mang theo lời chúc ấy sẽ bay lên bầu trời năm mới.</p>
+    <div class="chips">
+      <button class="chip" type="button" data-wish="Sức Khỏe">💪 Sức Khỏe</button>
+      <button class="chip" type="button" data-wish="Tài Lộc">💰 Tài Lộc</button>
+      <button class="chip" type="button" data-wish="Tình Duyên">💖 Tình Duyên</button>
+      <button class="chip" type="button" data-wish="Sự Nghiệp">🚀 Sự Nghiệp</button>
     </div>
   </section>
 
@@ -304,6 +304,8 @@
 
   /* ---------- Bao lì xì ---------- */
   var WISHES = [
+    "Chúc bạn một năm mới bình an: gia đình sum vầy, ông bà khỏe mạnh, nhà nhà ấm êm! 🏮",
+    "Năm mới chúc bạn bình an trong tâm, may mắn trong tay, hạnh phúc quanh năm bên người thương! 💖",
     "Năm 2027, chúc bạn sức khỏe dồi dào, đi đâu cũng được yêu quý, làm gì cũng thành công! 🌟",
     "Chúc bạn năm mới tiền vào như nước, tình duyên như ý, gia đình luôn ấm êm hạnh phúc! 💖",
     "Mong 2027 là năm bạn bứt phá: mục tiêu nào cũng chạm tới, ước mơ nào cũng thành thật! 🚀",
@@ -358,10 +360,10 @@
 
   /* ---------- Nhạc Tết ---------- */
   var audioCtx = null, musicTimer = null, step = 0, musicOn = false;
-  var MELODY = [72,76,79,81,79,76,74,76, 72,76,79,81,84,81,79,76,
-                74,76,79,76,74,72,74,0,  76,74,72,74,76,0,0,0,
-                72,76,79,81,79,76,74,76, 72,76,79,81,84,86,84,81,
-                79,81,79,76,74,76,74,72, 74,0,72,0,0,0,0,0];
+  var MELODY = [76,79,81,79,76,74,72,74, 76,79,81,84,81,79,76,74,
+                72,74,76,79,76,74,72,0,  74,76,74,72,69,72,0,0,
+                76,79,81,79,76,74,72,74, 76,79,81,84,86,84,81,79,
+                81,79,76,74,76,74,72,74, 72,0,72,0,0,0,0,0];
   var BASS = [48,0,55,0,53,0,55,0,48,0,55,0,50,0,55,0];
   function note(midi, time, dur, vol, type){
     var o = audioCtx.createOscillator(), g = audioCtx.createGain();
@@ -382,14 +384,30 @@
     o.connect(g); g.connect(audioCtx.destination);
     o.start(time); o.stop(time + 0.2);
   }
+  function cymbal(time, vol){
+    var len = audioCtx.sampleRate * 0.4;
+    var buf = audioCtx.createBuffer(1, len, audioCtx.sampleRate);
+    var data = buf.getChannelData(0);
+    for (var i = 0; i < len; i++) data[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 2);
+    var src = audioCtx.createBufferSource(); src.buffer = buf;
+    var f = audioCtx.createBiquadFilter(); f.type = "highpass"; f.frequency.value = 6000;
+    var g = audioCtx.createGain(); g.gain.value = vol;
+    src.connect(f); f.connect(g); g.connect(audioCtx.destination);
+    src.start(time);
+  }
   function playStep(){
     var t = audioCtx.currentTime + 0.03;
     var m = MELODY[step % MELODY.length];
-    if (m) { note(m, t, 0.42, 0.20); note(m + 12, t, 0.25, 0.045, "sine"); }
+    if (m) {
+      if (step % 4 === 0) note(m + 2, t - 0.02, 0.18, 0.05); /* nốt luyến đàn tranh */
+      note(m, t, 0.55, 0.20); note(m + 12, t, 0.3, 0.04, "sine");
+    }
     var b = BASS[step % BASS.length];
     if (b) note(b, t, 0.5, 0.14, "sine");
-    if (step % 4 === 0) drum(t, true);
-    else if (step % 4 === 2) drum(t, false);
+    var ph = step % 8;
+    if (ph === 0 || ph === 3 || ph === 4 || ph === 6) drum(t, ph === 0); /* trống lân đảo phách */
+    if (ph === 7) cymbal(t, 0.10);
+    if (step % 16 === 0 && step > 0) cymbal(t, 0.14);
     step++;
   }
   /* Chạm vào trang lần đầu là nhạc Tết tự phát (trình duyệt chặn nhạc tự kêu khi chưa chạm) */
@@ -400,7 +418,7 @@
     if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
     audioCtx.resume();
     step = 0; playStep();
-    musicTimer = setInterval(playStep, 235);
+    musicTimer = setInterval(playStep, 220);
     musicOn = true;
   }
   document.addEventListener("pointerdown", startMusic);
@@ -409,8 +427,8 @@
   document.getElementById("btnShare").addEventListener("click", function(){
     var url = location.href;
     if (navigator.share) {
-      navigator.share({ title: "Đêm Hội Điều Ước 2027 🏮",
-        text: "Chúc mừng năm mới 2027! Vào thả đèn điều ước và mở lì xì may mắn nhé 🏮", url: url }).catch(function(){});
+      navigator.share({ title: "Một Năm Mới Bình An 2027 🏮",
+        text: "Chúc mừng năm mới 2027! Vào mở lì xì nhận lời chúc bình an nhé 🏮", url: url }).catch(function(){});
     } else if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(url).then(function(){ showToast("Đã copy link, gửi cho mọi người thôi! 🔗"); });
     } else prompt("Copy link này nhé:", url);
