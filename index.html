@@ -90,6 +90,11 @@
   .env-back .lucky-label{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#b45309}
   .env-back p{font-size:15.5px;line-height:1.65;font-weight:600}
   .hint{margin-top:24px;font-size:13.5px;color:#94a3b8}
+  .yt-wrap{display:none;margin:18px auto 0;max-width:560px;aspect-ratio:16/9;border-radius:18px;overflow:hidden;
+    border:1px solid rgba(253,230,138,.55);box-shadow:0 18px 44px rgba(0,0,0,.4)}
+  .yt-wrap.show{display:block}
+  .yt-wrap iframe{width:100%;height:100%;border:0;display:block}
+  .btn-song{background:linear-gradient(120deg,#e11d48,#f59e0b);color:#fff}
   footer{margin-top:14px;font-size:13px;color:#7c8db5;line-height:1.7}
   .toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);z-index:6;background:rgba(8,25,40,.96);
     border:1px solid rgba(94,234,212,.65);color:#ccfbf1;padding:11px 20px;border-radius:999px;font-size:14.5px;font-weight:600;
@@ -132,6 +137,7 @@
   </p>
 
   <div class="btns">
+    <button class="btn-song" id="btnSong" type="button">▶ Nghe Một Năm Mới Bình An</button>
     <button class="btn-lantern" id="btnLantern" type="button">🏮 Thả đèn điều ước</button>
     <button class="btn-ghost" id="btnFire" type="button">🎆 Bắn pháo hoa</button>
   </div>
@@ -158,6 +164,8 @@
       <button class="btn-ghost" id="btnShare" type="button">🔗 Chia sẻ cho bạn bè</button>
     </div>
   </section>
+
+  <div class="yt-wrap" id="ytWrap" aria-label="Video Một Năm Mới Bình An - Sơn Tùng M-TP"></div>
 
   <section class="panel">
     <h2>Chọn điều ước của bạn</h2>
@@ -422,6 +430,16 @@
     musicOn = true;
   }
   document.addEventListener("pointerdown", startMusic);
+
+  /* ---------- Nghe bài Một Năm Mới Bình An (video chính thức trên YouTube) ---------- */
+  document.getElementById("btnSong").addEventListener("click", function(){
+    var wrap = document.getElementById("ytWrap");
+    if (musicTimer) { clearInterval(musicTimer); musicTimer = null; musicOn = false; }
+    wrap.innerHTML = '<iframe src="https://www.youtube.com/embed/Thf6-faRGI4?autoplay=1&rel=0" title="Một Năm Mới Bình An - Sơn Tùng M-TP" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+    wrap.classList.add("show");
+    wrap.scrollIntoView({ behavior: "smooth", block: "center" });
+    launch(); setTimeout(launch, 350);
+  });
 
   /* ---------- Chia sẻ ---------- */
   document.getElementById("btnShare").addEventListener("click", function(){
